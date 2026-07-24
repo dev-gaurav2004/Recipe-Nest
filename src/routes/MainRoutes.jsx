@@ -10,8 +10,7 @@ import Updateinfo from '../compenents/Updateinfo'
 const MainRoutes = () => {
   return (
     <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path='/Home' element={<Home />} />
+        <Route path='/' element={<Home />} />
         <Route path='/SingleRecipe/:id' element={<SingleRecipe />} />
         <Route path='/Favourites' element={<Favourites />} />
         <Route path='/Recipes' element={<Recipes />} />
